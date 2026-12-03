@@ -81,7 +81,7 @@ function RelatedCard({ product }: { product: ShopifyProduct }) {
           />
         ) : (
           <Image
-            src="/logo.png"
+            src="/logo.jpeg"
             alt={product.title}
             width={80}
             height={80}

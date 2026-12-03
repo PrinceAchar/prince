@@ -60,7 +60,7 @@ export default function ProductReorder({ products, order, onChange }: ProductReo
               {img ? (
                 <Image src={img.url} alt={product.title} fill className="object-cover" sizes="40px" />
               ) : (
-                <Image src="/logo.png" alt={product.title} width={40} height={40} className="w-full h-full object-contain opacity-30 p-1" />
+                <Image src="/logo.jpeg" alt={product.title} width={40} height={40} className="w-full h-full object-contain opacity-30 p-1" />
               )}
             </div>
             <span className="flex-1 text-[13px] font-medium text-brand-black truncate">{product.title}</span>
@@ -90,7 +90,7 @@ export default function ProductReorder({ products, order, onChange }: ProductReo
                   {img ? (
                     <Image src={img.url} alt={product.title} fill className="object-cover" sizes="32px" />
                   ) : (
-                    <Image src="/logo.png" alt={product.title} width={32} height={32} className="w-full h-full object-contain opacity-30 p-1" />
+                    <Image src="/logo.jpeg" alt={product.title} width={32} height={32} className="w-full h-full object-contain opacity-30 p-1" />
                   )}
                 </div>
                 <span className="flex-1 text-[12px] text-gray truncate">{product.title}</span>

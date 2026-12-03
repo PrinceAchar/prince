@@ -4,8 +4,8 @@ export const defaultContent: SiteContent = {
   settings: {
     siteName: "Prince Achar",
     siteDescription: "Handcrafted pickles and preserves from the heart of Old Delhi. Authentic flavors passed down through generations since 1980.",
-    logoUrl: "/logo.png",
-    ogImageUrl: "/logo.png",
+    logoUrl: "/logo.jpeg",
+    ogImageUrl: "/logo.jpeg",
     theme: "light",
     organization: {
       name: "Prince Achar",

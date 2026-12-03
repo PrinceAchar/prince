@@ -29,7 +29,7 @@ const organizationJsonLd = {
       "@id": `${SITE_URL}/#organization`,
       name: SITE_NAME,
       url: SITE_URL,
-      logo: `${SITE_URL}/logo.png`,
+      logo: `${SITE_URL}/logo.jpeg`,
       description: SITE_DESCRIPTION,
       address: {
         "@type": "PostalAddress",
@@ -66,7 +66,7 @@ const organizationJsonLd = {
       "@id": `${SITE_URL}/#store`,
       name: SITE_NAME,
       url: SITE_URL,
-      image: `${SITE_URL}/logo.png`,
+      image: `${SITE_URL}/logo.jpeg`,
       telephone: "+91 98118 78767",
       priceRange: "₹₹",
       address: {

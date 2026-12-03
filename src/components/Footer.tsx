@@ -30,7 +30,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-6 md:divide-x md:divide-brand-black/10 text-center md:text-left">
           <div className="col-span-1 sm:col-span-2 md:col-span-1 md:px-6 flex flex-col items-center md:items-start">
             <Image
-              src={content.settings.logoUrl || "/logo.png"}
+              src={content.settings.logoUrl || "/logo.jpeg"}
               alt={content.settings.siteName}
               width={200}
               height={75}

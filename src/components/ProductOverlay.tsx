@@ -87,7 +87,7 @@ export default function ProductOverlay({ product, onClose }: ProductOverlayProps
             ) : (
               <div className="flex items-center justify-center h-full">
                 <Image
-                  src="/logo.png"
+                  src="/logo.jpeg"
                   alt={product.title}
                   width={150}
                   height={150}
@@ -184,7 +184,7 @@ export default function ProductOverlay({ product, onClose }: ProductOverlayProps
           {images.length === 0 && (
             <div className="w-[60px] h-[60px] rounded-lg overflow-hidden flex-shrink-0 opacity-60">
               <Image
-                src="/logo.png"
+                src="/logo.jpeg"
                 alt={product.title}
                 fill
                 className="object-cover"
@@ -231,7 +231,7 @@ export default function ProductOverlay({ product, onClose }: ProductOverlayProps
           ) : (
             <div className="flex items-center justify-center h-full">
               <Image
-                src="/logo.png"
+                src="/logo.jpeg"
                 alt={product.title}
                 width={150}
                 height={150}
