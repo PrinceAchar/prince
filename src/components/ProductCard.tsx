@@ -117,7 +117,7 @@ export default function ProductCard({ product, featured = false }: ProductCardPr
           </>
         ) : (
           <Image
-            src="/logo.jpeg"
+            src="/logo.png"
             alt={product.title}
             width={120}
             height={120}

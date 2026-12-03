@@ -60,7 +60,7 @@ function mapCartToItems(cart: Cart): CartItem[] {
       variantTitle: variant.title,
       price: variant.price.amount,
       currencyCode: variant.price.currencyCode,
-      image: image?.url || "/logo.jpeg",
+      image: image?.url || "/logo.png",
       quantity: line.quantity,
     };
   });

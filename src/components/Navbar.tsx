@@ -128,7 +128,7 @@ export default function Navbar() {
         {/* Center: Logo */}
         <div className="absolute left-1/2 -translate-x-1/2">
           <Link href="/" className="flex items-center justify-center">
-            <Image src="/logo.jpeg" alt="Prince Achar" width={50} height={50} className="h-[45px] md:h-[60px] w-auto object-contain" />
+            <Image src="/logo.png" alt="Prince Achar" width={50} height={50} className="h-[45px] md:h-[60px] w-auto object-contain" />
           </Link>
         </div>
 
@@ -197,7 +197,7 @@ export default function Navbar() {
                               />
                             ) : (
                               <Image
-                                src="/logo.jpeg"
+                                src="/logo.png"
                                 alt={product.title}
                                 width={40}
                                 height={40}

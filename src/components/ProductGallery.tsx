@@ -24,7 +24,7 @@ export default function ProductGallery({ product }: { product: ShopifyProduct })
         ) : (
           <div className="flex items-center justify-center h-full">
             <Image
-              src="/logo.jpeg"
+              src="/logo.png"
               alt={product.title}
               width={150}
               height={150}
